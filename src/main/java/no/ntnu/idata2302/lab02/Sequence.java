@@ -65,9 +65,10 @@ public class Sequence {
     }
 
     /**
-     * Append the given item at the end of the sequence
+     * Insert the given item at the given index in the sequence
      *
      * @param item the item that must be inserted
+     * @param index the position where the item should be inserted
      */
     public void insert(int item, int index) {
         // TODO: Implement
